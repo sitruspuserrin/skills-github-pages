@@ -1,3 +1,3 @@
 ---
-title: Welcome to my blog!
+title: this is a trial and error process!
 ---
